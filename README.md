@@ -188,17 +188,7 @@ View the HTML report:
 npx playwright show-report
 ```
 
-## 8. API Testing
-
-API automation was not implemented as part of this submission.
-
-I am currently learning API automation and do not yet have sufficient practical experience to implement and validate API test scenarios independently.
-
-I prefer to be transparent about this limitation rather than submit incomplete or unverified tests.
-
-This is an area I am actively working to improve.
-
-## 9. Legacy Test Analysis
+## 8. Legacy Test Analysis
 
 The legacy test suite contained several issues that could lead to unreliable test execution and incorrect validations.
 
@@ -242,7 +232,7 @@ npx playwright test tests/legacy --repeat-each=10 --workers=4
 1. Always use `await` with asynchronous Playwright actions and avoid fixed waits.
 2. Avoid shared mutable test data and use reliable locators with meaningful assertions.
 
-## 10. Exploratory Testing
+## 09. Exploratory Testing
 
 Manual exploratory testing was performed using the following SauceDemo users:
 
@@ -299,13 +289,13 @@ The test selected `Sauce Labs Backpack` from the dashboard, but the details page
 
 The test reproduced the defect successfully. It is marked as an expected failure using Playwright's `test.fail()`.
 
-## 11. Known Limitations and Assumptions
+## 10. Known Limitations and Assumptions
 
 - API automation has not been implemented as I don't have experience with API automation. I'll be learning API automation with playwright&#x20;
 - Performance observations have not been supported by formal timing measurements.
 - The exploratory automation currently covers the product mismatch finding only.
 - The About Us page behavior differs between the two test users.
 
-## 12. AI Assistance
+## 11. AI Assistance
 
 I used an AI assistant (Claude) in this assignment for learning and understanding web-first assertions, learning how to create and use custom fixtures, Reviewing my page objects, setup file and config for mistakes, structuring and improving this README file, structuring the bug reporting document (format, severity and wording). All exploratory testing, test execution and verification were done by me.
